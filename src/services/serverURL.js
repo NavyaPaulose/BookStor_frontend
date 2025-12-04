@@ -1,0 +1,1 @@
+export const serverURL="https://bookstore-back-lyxz.onrender.com"
